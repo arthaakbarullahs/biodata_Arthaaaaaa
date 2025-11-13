@@ -1,0 +1,144 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+  background: #001133;
+  color: #222;
+}
+
+/* Partikel latar */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  background: rgba(255,255,255,0.95);
+  margin: 40px auto;
+  padding: 25px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.header {
+  text-align: center;
+  border-bottom: 2px solid #00aaff;
+  padding-bottom: 10px;
+}
+
+#typing-text {
+  color: #0044cc;
+  font-size: 30px;
+  letter-spacing: 1px;
+  margin: 10px 0;
+  border-right: 3px solid #0044cc;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #0044cc; }
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #00aaff, #0044cc);
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: linear-gradient(135deg, #0088ff, #0022aa);
+  transform: scale(1.05);
+}
+
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.photo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00aaff;
+  margin-right: 25px;
+  transition: transform 0.3s;
+}
+
+.photo img:hover {
+  transform: scale(1.05);
+}
+
+.info th {
+  text-align: left;
+  width: 120px;
+  padding: 6px;
+  color: #0044cc;
+}
+
+.info td {
+  padding: 6px;
+}
+
+.blok {
+  margin-top: 30px;
+}
+
+.blok h2 {
+  background: #00aaff;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 6px 0;
+  border-bottom: 1px dotted #ddd;
+}
+
+.skills span {
+  background: #0044cc;
+  color: white;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 15px;
+  display: inline-block;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.skills span:hover {
+  background: #00aaff;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  color: #666;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
